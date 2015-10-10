@@ -4,6 +4,20 @@ Principis de disseny
 
 * Programa prioritzatn  interfícies per davant de les implementacions.
 
+`  Map<String, Feeling> list = new HashMap<>();`
+
+Molt millor que:
+`  HashMap<String, Feeling> list = new HashMap<>();`
+
+Un algre exemple amb llistes:
+
+` List<Command> list;`
+
+  `public MacroCommand() {`
+    `list = new ArrayList<Command>();`
+  `}`
+
+
 * Favor compisition, abans que  l'herència.
 
 * Esforça't per mantenir dissenys cohesionats de manera fluixa entre objectes que interactuen.
