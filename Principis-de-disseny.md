@@ -1,6 +1,6 @@
 Principis de disseny
 
-* Identificar els aspectes de la teva aplicació que poden canviar i spear-los dels aspectes que no canvairan.
+* Identificar els aspectes de la teva aplicació que poden canviar i separar-los dels aspectes que no canvairan.
 
 * Programa prioritzatn  interfícies per davant de les implementacions.
 
