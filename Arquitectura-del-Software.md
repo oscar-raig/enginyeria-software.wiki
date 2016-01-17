@@ -1,9 +1,17 @@
 #Arquitectura del Software
 
-##Llibres que recomano:
+##Recursos que recomano:
 
 * Domain Driven Design 
 
-    * Implementing Domain-Driven Design, de Vaughn Vernon. És un llibre escrit el 2014. Supera el d'Eric Evans. Exemples en Java. Introdueix molts temes moderns de programacio com Arquitectures Hexagonals, Command Segregation Principle, Event Source.
+    * Llibres
+        * Implementing Domain-Driven Design, de Vaughn Vernon. És un llibre escrit el 2014. Supera el d'Eric Evans. Exemples en Java. Introdueix molts temes moderns de programacio com Arquitectures Hexagonals, Command Segregation Principle, Event Source.
 
-    * Domain-Driven Design: Tackling Complexity in the Heart of Software, Eric Evans. És un llibre del 2003. Va introduïr temes importants com els bounded context, que no han estat explotats fins 10 anys més tard. La meitat del llibre parla de enginyeria classica. La segona part és la innovadora.
+        * Domain-Driven Design: Tackling Complexity in the Heart of Software, Eric Evans. És un llibre del 2003. Va introduïr temes importants com els bounded context, que no han estat explotats fins 10 anys més tard. La meitat del llibre parla de enginyeria classica. La segona part és la innovadora.
+
+    
+* Clean Arquitecture
+    
+    * Videos
+        * [Robert C Martin - Clean Architecture and Design] (https://www.youtube.com/watch?v=Nsjsiz2A9mg)
+
