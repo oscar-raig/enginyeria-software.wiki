@@ -1,1 +1,1 @@
-Welcome to the enginyeria_software wiki!
+Welcome to the enginyeria-software wiki!
