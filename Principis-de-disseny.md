@@ -2,7 +2,7 @@
 
 * Identificar els aspectes de la teva aplicació que poden canviar i separar-los dels aspectes que no canviaran.
 
-* Programa prioritzatn  interfícies per davant de les implementacions.
+* Programa prioritzant  interfícies per davant de les implementacions.
 
 `  Map<String, Feeling> list = new HashMap<>();`
 
