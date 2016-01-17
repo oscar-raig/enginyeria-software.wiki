@@ -9,7 +9,7 @@
 Molt millor que:
 `  HashMap<String, Feeling> list = new HashMap<>();`
 
-Un algre exemple amb llistes:
+Un altre exemple amb llistes:
 
 ` List<Command> list;`
 
@@ -18,10 +18,10 @@ Un algre exemple amb llistes:
   `}`
 
 
-* Favor compisition, abans que  l'herència.
+* Prioritza  la composició de classes, abans que  l'herència.
 
 * Esforça't per mantenir dissenys cohesionats de manera fluixa entre objectes que interactuen.
 
-* Prncipi del mínim coneixement: parla només amb els teus amics inmediats.
+* Principi del mínim coneixement: parla només amb els teus amics inmediats.
 
 * Principi de Hollywood; No ens truquis, ja et trucarem nosaltres. 
