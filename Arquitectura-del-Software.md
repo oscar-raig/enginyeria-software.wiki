@@ -13,5 +13,5 @@
 * Clean Arquitecture
     
     * Videos
-        * [Robert C Martin - Clean Architecture and Design] (https://www.youtube.com/watch?v=Nsjsiz2A9mg)
+        * [Robert C Martin - Clean Architecture and Design] (https://www.youtube.com/watch?v=Nsjsiz2A9mg). Molta palla,  però les 4 transparències del final són importants. 
 
