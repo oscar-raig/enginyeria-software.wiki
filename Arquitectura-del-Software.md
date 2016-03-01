@@ -17,3 +17,4 @@
 
     * Links
         * [Robert C Martin -  Clean Architecture and Design] (https://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html)  
+            * "_El nom d'alguna cosa declarada en un cercle exterior no ha de ser mencionat per el codi en un cercle interior_
