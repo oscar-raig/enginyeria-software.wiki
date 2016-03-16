@@ -25,3 +25,6 @@ Un altre exemple amb llistes:
 * Principi del mínim coneixement: parla només amb els teus amics inmediats.
 
 * Principi de Hollywood; No ens truquis, ja et trucarem nosaltres. 
+* Command Query Sepration: Dividir els mètodes de l'objecte en dos categories. 
+    * Queries: Retorna el resultat i no modifica l'estat.
+    * Commands: Modifica l'estat i no retorna un valor.
