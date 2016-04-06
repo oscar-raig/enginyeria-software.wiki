@@ -11,3 +11,5 @@ Programming in Scala, Martin Oderesky, Lex Spoon, Bill Venners
 Tutorials on line 
 
 [Twitter Scala School](http://twitter.github.io/scala_school/)
+
+[Testing](http://www.scalatest.org/)
