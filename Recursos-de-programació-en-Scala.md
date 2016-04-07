@@ -13,3 +13,5 @@ Tutorials on line
 [Twitter Scala School](http://twitter.github.io/scala_school/)
 
 [Testing](http://www.scalatest.org/)
+
+[Sbt amb tutorials](http://www.scala-sbt.org/)
