@@ -24,4 +24,4 @@ Basic types of No SQL Databases:
   * Cassandra
   * Apache HBASE 
  
-
+Some Key-value databases can use metadata to index some values across the indexes, like a Document database.
