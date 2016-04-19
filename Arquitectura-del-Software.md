@@ -21,6 +21,11 @@
         * [Robert C Martin -  Clean Architecture and Design] (https://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html)  
             * _"El nom d'alguna cosa declarada en un cercle exterior no ha de ser mencionat per el codi en un cercle interior"_
 
+        * Carpetes:
+            * controller: En aquesta carpeta hi han els controlladors, s'encarreguen de instanciar els Serveis
+            * domain: En aquesta carpeta hi han les entitats. 
+            * services: En aquesta capreta hi han els serveis que implementen casos d'ús. 
+
 * Command Query Responsability Segregation
     * Llibres 
         * Exploring CQRS and Event Sourcing
