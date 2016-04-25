@@ -17,4 +17,10 @@ L'ús de REPOSITORIS te moltes aventatges incloent les següents:
 
 * Els clients veuen un model simple per obtenir objectes persistents i gestionar el seu cicle de vida.
 
-* Deslliguen l'aplicació i el 
+* Deslliguen l'aplicació i el disseny del domini DE:
+ 
+ * La estratègia de persistència.
+
+ * Estratègies múltiples de de base de dades.
+
+ * Múltiple orígens de dades.
