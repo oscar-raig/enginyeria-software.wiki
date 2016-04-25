@@ -1,3 +1,7 @@
+# Agregats
+
+Definició: Un agregat és un cluster d'objectes associats en que nosaltres tractem com a una unitat de canis de dades.
+
 # Repositoris
 
 Hi han diferents maneres de obtenir  una referència a un objecte:
