@@ -1,4 +1,6 @@
 * [[Arquitectura del Software]]
+ * [[Domain Driven Design]]
+
 * [[Infraestructura]]
 * [[No SQL]]
 * [[Patrons de disseny]]
