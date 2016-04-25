@@ -2,6 +2,20 @@
 
 Definició: Un agregat és un cluster d'objectes associats en que nosaltres tractem com a una unitat de canvis de dades.
 
+Regles al aplicar a totes les transaccions:
+
+* L' ENTITAT arrel té una identifiació global i és la responsable última  de chequejar els invariants.
+
+* Les ENITITATs arrel tenen identificació global. Les ENTITATS de dintre dels limits tenen identitat local, únic dintre del agregat.
+
+* Res fora dels límits del  AGGREGAT pot fer referència a alguna cosa de dintre que no sigui l'ENTITAT arrel.
+
+* Els objectes dintre dels AGGREGATs poden tenir referència a altres AGREGATs arrel.
+
+* Una operació d'esborrat ha de esborrar tot el que hi ha dintre dels límits del AGREGATS a la vegada.
+
+* Quan un canvi a qualsevol objecte de dintre del AGREGAT és commitejat, tots els invariants de dintre de tot l'AGGREGAT ha de ser satisfet.
+
 # Repositoris
 
 Hi han diferents maneres de obtenir  una referència a un objecte:
