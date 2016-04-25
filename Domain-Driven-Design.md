@@ -10,3 +10,5 @@ Hi han diferents maneres de obtenir  una referència a un objecte:
 
 
 Un REPOSITORI representa tots els objectes d'un cert tipus com un conjunt. Funciona com una col.lecció, excepte amb un sistema més elaborat de capacitat de consulta.
+
+El REPOSITORI obté l'objecte que s'ha demanat, ENCAPSULANT la maquinària de les queries de la base de dades i el mapeig de les METADATA.
