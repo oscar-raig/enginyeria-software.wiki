@@ -1,5 +1,5 @@
 * [[Arquitectura del Software]]
- * [[Domain Driven Design]]
+ * [[Disseny Dirigit pel Domini]]
 
 * [[Infraestructura]]
 * [[No SQL]]
