@@ -26,6 +26,7 @@
             * domain/model: En aquesta carpeta hi han les entitats. 
             * services: En aquesta capreta hi han els serveis que implementen casos d'ús. 
             * infrastructure: Bases de dades
+                * Persistence: Aqui hi haurien d'haver-hi les classes repositories.
 
 * Command Query Responsability Segregation
     * Llibres 
