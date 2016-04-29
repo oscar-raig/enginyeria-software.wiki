@@ -25,6 +25,7 @@
             * controller: En aquesta carpeta hi han els controlladors, s'encarreguen de instanciar els Serveis
             * domain/model: En aquesta carpeta hi han les entitats. 
             * services: En aquesta capreta hi han els serveis que implementen casos d'ús. 
+            * infrastructure: Bases de dades
 
 * Command Query Responsability Segregation
     * Llibres 
