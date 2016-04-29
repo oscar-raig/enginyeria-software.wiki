@@ -23,7 +23,7 @@
 
         * Carpetes:
             * controller: En aquesta carpeta hi han els controlladors, s'encarreguen de instanciar els Serveis
-            * domain: En aquesta carpeta hi han les entitats. 
+            * domain/model: En aquesta carpeta hi han les entitats. 
             * services: En aquesta capreta hi han els serveis que implementen casos d'ús. 
 
 * Command Query Responsability Segregation
