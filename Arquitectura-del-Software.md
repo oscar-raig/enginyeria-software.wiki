@@ -32,3 +32,10 @@
     * Llibres 
         * Exploring CQRS and Event Sourcing
         * Analysis of the Advantages and Disadvantages of the Command Query Responsibility Segregation Pattern (Document)
+
+* Is Design Dead? de Martin Fowler.
+[Link a l'article de Martin Fowler](http://martinfowler.com/articles/designDead.html#TheEnablingPracticesOfXp) 
+  * Les pràctiques facilitadores de XP:
+     Hi ha moltes parts facilitadores. Les principals són:
+       * Les pràctiques de testing i
+       * L'integració continua. 
