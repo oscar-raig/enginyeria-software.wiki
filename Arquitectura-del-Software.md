@@ -39,5 +39,5 @@
      Hi ha moltes parts facilitadores. Les principals són:
        * Les pràctiques de testing i
        * L'integració continua. 
-     L' altre part és el refactoring. La gent que refactoritza el seu codi de la disciplinada manera suggerida per XP, troba una diferència significativa en la efectivitat comparada si ho fas de manera ineficaç, si fas una reestructuració ad-hoc.
+       * L' altre part és el refactoring. La gent que refactoritza el seu codi de la disciplinada manera suggerida per XP, troba una diferència significativa en la efectivitat comparada si ho fas de manera ineficaç, si fas una reestructuració ad-hoc.
 
