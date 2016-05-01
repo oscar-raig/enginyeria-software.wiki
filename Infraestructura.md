@@ -8,6 +8,7 @@
 
 Imprescindibles:
 [Pàgina web amb molts cursos gratuïts](https://qwiklabs.com/)
+
 [Canal de Youtube de AWS](https://www.youtube.com/user/AmazonWebServices)
 
 
