@@ -1,6 +1,6 @@
-#Arquitectura del Software
+# Arquitectura del Software
 
-##Recursos que recomano:
+## Recursos que recomano:
 
 * Domain Driven Design 
 
